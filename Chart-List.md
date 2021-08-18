@@ -19,6 +19,7 @@
 
 *Idea List* - Finally, we're always looking for new types of interesting visualizations to develop. We've discussed adding the following:  
 
+- Add charts from clinDataReview pacakge (e.g. treemap) - vignette with examples is [here](https://cran.r-project.org/web/packages/clinDataReview/vignettes/clinDataReview-dataVisualization.html)
 - Nephrotoxicity Domain
     - Identify subjects with serum creatinine values exceeding ULN (plots of SCr over time).
     - Identify subjects with elevations of serum creatinine >2x baseline, even if the values remain within the normal range.
