@@ -19,6 +19,8 @@
 
 *Idea List* - Finally, we're always looking for new types of interesting visualizations to develop. We've discussed adding the following:  
 
+- Forestly - https://elong0527.github.io/forestly/articles/example.html
+- Web Codebook - https://github.com/RhoInc/web-codebook
 - Add charts from clinDataReview pacakge (e.g. treemap) - vignette with examples is [here](https://cran.r-project.org/web/packages/clinDataReview/vignettes/clinDataReview-dataVisualization.html)
 - Nephrotoxicity Domain
     - Identify subjects with serum creatinine values exceeding ULN (plots of SCr over time).
